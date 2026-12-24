@@ -1,1 +1,1 @@
-https://app.countryspiritshop.com/
+Developed for Country Spirit Shop.
